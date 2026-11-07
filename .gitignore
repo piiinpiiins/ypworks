@@ -3,6 +3,7 @@ _temp/
 
 # 改版規劃文件（不上線）
 DIP_2026/
+1028_website_plan/*.md
 
 # macOS 資料夾中繼檔
 .DS_Store
