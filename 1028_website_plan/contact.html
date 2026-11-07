@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>洽詢工作坊、實驗室建置與材料研發合作｜Living Machines Lab</title>
+    <meta name="description" content="洽詢 Living Machines Lab 的工作坊與課程、實驗室建置顧問或材料研發合作。">
+    <!-- SEO：網域還沒定，上線前把 domain-tbd.example 全部換成正式網址 -->
+    <link rel="canonical" href="https://domain-tbd.example/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Living Machines Lab">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="洽詢工作坊、實驗室建置與材料研發合作｜Living Machines Lab">
+    <meta property="og:description" content="洽詢 Living Machines Lab 的工作坊與課程、實驗室建置顧問或材料研發合作。">
+    <meta property="og:url" content="https://domain-tbd.example/contact.html">
+    <meta property="og:image" content="https://domain-tbd.example/images/hero-home-lab.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="876">
+    <meta property="og:image:alt" content="黃宜品在陽台的 Home Lab 檢查真菌材料">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="../Yipin%20photo.png">
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js"></script>
+</head>
+<body>
+
+<div class="preview-bar">
+    <div class="wrap"><strong>預覽版 Preview</strong>　<span class="ph">黃底文字</span>是待確認的佔位內容。表單服務還沒接上，送出時不會傳送任何資料。</div>
+</div>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="index.html" aria-label="Living Machines Lab 首頁">
+            <span class="brand-name">Living Machines Lab</span>
+            <span class="brand-founder">黃宜品 Yi-Pin Huang</span>
+        </a>
+        <nav class="site-nav" aria-label="主要選單">
+            <a href="services.html">服務 Services</a>
+            <a href="cases.html">案例 Cases</a>
+            <a href="about.html">關於 About</a>
+        </nav>
+        <a class="btn header-cta" href="contact.html" aria-current="page">洽詢合作</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="wrap">
+            <p class="eyebrow" data-reveal>Contact</p>
+            <h1 data-reveal>先聊聊
+                <span class="en">Let's talk</span>
+            </h1>
+            <p class="lead" data-reveal>填寫下面的表單，我會在 3 個工作天內回覆。如果還沒想清楚要做什麼也沒關係，簡單寫下你的想法就好。</p>
+        </div>
+    </section>
+
+    <div class="wrap contact-grid">
+
+        <!-- 接上 Formspree：把 action 和 data-endpoint 都換成 https://formspree.io/f/你的表單 ID，再拿掉下方的預覽提示 -->
+        <form class="form" id="inquiry-form" method="post" action="" data-endpoint="" novalidate data-reveal>
+            <input type="hidden" name="_subject" value="Living Machines Lab 網站洽詢">
+
+            <div class="field-row">
+                <div class="field">
+                    <label for="org">單位名稱<span class="req">必填</span></label>
+                    <input type="text" id="org" name="organization" autocomplete="organization" placeholder="學校、機構或公司名稱" required>
+                </div>
+                <div class="field">
+                    <label for="name">聯絡人與職稱<span class="req">必填</span></label>
+                    <input type="text" id="name" name="name" autocomplete="name" placeholder="例如：王小明／系主任" required>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="email">Email<span class="req">必填</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <fieldset class="field">
+                <legend>想洽詢的服務<span class="req">必填</span></legend>
+                <div class="choice-grid">
+                    <label class="choice"><input type="radio" name="service" value="workshops" required> 工作坊與課程</label>
+                    <label class="choice"><input type="radio" name="service" value="lab-setup"> 實驗室建置顧問</label>
+                    <label class="choice"><input type="radio" name="service" value="material-rd"> 材料研發合作</label>
+                    <label class="choice"><input type="radio" name="service" value="other"> 其他／還不確定</label>
+                </div>
+            </fieldset>
+
+            <div class="field-row">
+                <div class="field">
+                    <label for="audience">對象與人數</label>
+                    <input type="text" id="audience" name="audience" placeholder="例如：設計系大三學生，約 20 人">
+                </div>
+                <div class="field">
+                    <label for="timing">預計時間</label>
+                    <input type="text" id="timing" name="timing" placeholder="例如：2027 年春季學期">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="budget">預算範圍</label>
+                <select id="budget" name="budget">
+                    <option value="尚未確定">尚未確定</option>
+                    <option value="NT$ 5 萬以下">NT$ 5 萬以下</option>
+                    <option value="NT$ 5–15 萬">NT$ 5–15 萬</option>
+                    <option value="NT$ 15–50 萬">NT$ 15–50 萬</option>
+                    <option value="NT$ 50 萬以上">NT$ 50 萬以上</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="message">想做的事<span class="req">必填</span></label>
+                <textarea id="message" name="message" placeholder="簡單描述你的想法，也可以附上參考連結" required></textarea>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" tabindex="-1" hidden>
+                這是預覽版：表單服務還沒接上，資料<strong>不會送出</strong>，也不會被儲存。<br>
+                <span class="ph">待補：Formspree 表單網址（開好帳號、建立表單後提供）</span>
+            </div>
+
+            <p class="form-status" id="form-result" role="status" tabindex="-1" hidden></p>
+
+            <div class="btn-row">
+                <button class="btn" type="submit">送出洽詢</button>
+            </div>
+        </form>
+
+        <aside>
+            <div class="aside-card" data-reveal>
+                <h3>接下來會發生什麼</h3>
+                <ol class="dash-list">
+                    <li><strong>回覆</strong>：3 個工作天內回信</li>
+                    <li><strong>聊聊</strong>：免費的 30 分鐘線上會議</li>
+                    <li><strong>提案</strong>：一週內提出內容規劃與報價</li>
+                </ol>
+            </div>
+            <div class="aside-card" data-reveal>
+                <h3>其他聯絡方式</h3>
+                <ul class="dash-list">
+                    <li>Email：<a href="mailto:apinrec@gmail.com">apinrec@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/yipin.play/" target="_blank" rel="noopener">Instagram @yipin.play</a></li>
+                </ul>
+            </div>
+            <div class="aside-card" data-reveal>
+                <h3>還在想要哪一種服務？</h3>
+                <p>先看看三種合作方式的內容與例子。</p>
+                <p><a href="services.html">看服務內容 →</a></p>
+            </div>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div>
+                <p class="footer-brand">Living Machines Lab</p>
+                <p>從一包菌種，到一間實驗室。</p>
+            </div>
+            <div>
+                <h4>聯絡 Contact</h4>
+                <ul>
+                    <li><a href="mailto:apinrec@gmail.com">apinrec@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/yipin.play/" target="_blank" rel="noopener">Instagram @yipin.play</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>更多 More</h4>
+                <ul>
+                    <li><a href="index.html">首頁 Home</a></li>
+                    <li><a href="services.html">服務 Services</a></li>
+                    <li><a href="../index.html">作品庫 Design in Progress</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Living Machines Lab｜黃宜品 Yi-Pin Huang</p>
+    </div>
+</footer>
+
+</body>
+</html>

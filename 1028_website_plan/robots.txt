@@ -1,0 +1,9 @@
+# 這個檔案只有放在網域根目錄才有作用（例如 https://正式網址/robots.txt）
+# 上線前把 domain-tbd.example 換成正式網址
+
+User-agent: *
+Allow: /
+# 規劃用的 md 檔不要出現在搜尋結果
+Disallow: /*.md$
+
+Sitemap: https://domain-tbd.example/sitemap.xml

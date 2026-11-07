@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 網域還沒定：上線前把 domain-tbd.example 全部換成正式網址；新增頁面時在這裡加一筆 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://domain-tbd.example/</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/services.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/cases.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/cases/vision-base.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/cases/living-materials-series.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/cases/sequence-to-substance.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/cases/planar-forming.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/about.html</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://domain-tbd.example/contact.html</loc><lastmod>2026-10-31</lastmod></url>
+</urlset>
