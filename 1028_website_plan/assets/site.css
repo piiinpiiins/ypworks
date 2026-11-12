@@ -216,6 +216,15 @@ summary:focus-visible {
 }
 
 .site-nav a:hover { color: var(--fg); background: none; border-bottom-color: var(--fg); }
+
+.site-nav .lang-switch {
+  padding: 1px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--fg);
+}
+
+.site-nav .lang-switch:hover { border-color: var(--fg); }
 .site-nav a[aria-current] { color: var(--fg); border-bottom-color: var(--fg); }
 
 .site-nav { margin-left: auto; }
@@ -1061,9 +1070,9 @@ blockquote.quote cite {
     padding-left: max(16px, env(safe-area-inset-left));
     padding-right: max(16px, env(safe-area-inset-right));
   }
-  .site-header .wrap { padding-top: 10px; padding-bottom: 10px; }
+  .site-header .wrap { padding-top: 10px; padding-bottom: 10px; gap: 8px 12px; }
   .brand { order: 1; }
-  .header-cta { order: 2; margin-left: auto; }
+  .header-cta { order: 2; margin-left: auto; padding: 6px 12px; }
   .site-nav { order: 3; width: 100%; margin-left: 0; gap: 4px 16px; }
   .hero { padding: 44px 0 64px; }
   .section, .service-section { padding: 64px 0; }

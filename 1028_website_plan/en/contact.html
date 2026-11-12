@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact: Workshops, Lab Setup and Material R&amp;D | Living Machines Lab</title>
+    <meta name="description" content="Get in touch with Living Machines Lab about workshops and courses, lab setup consulting, or material R&amp;D.">
+    <!-- SEO：網域還沒定，上線前把 domain-tbd.example 全部換成正式網址 -->
+    <link rel="canonical" href="https://domain-tbd.example/en/contact.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://domain-tbd.example/contact.html">
+    <link rel="alternate" hreflang="en" href="https://domain-tbd.example/en/contact.html">
+    <link rel="alternate" hreflang="x-default" href="https://domain-tbd.example/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Living Machines Lab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:title" content="Contact: Workshops, Lab Setup and Material R&amp;D | Living Machines Lab">
+    <meta property="og:description" content="Get in touch with Living Machines Lab about workshops and courses, lab setup consulting, or material R&amp;D.">
+    <meta property="og:url" content="https://domain-tbd.example/en/contact.html">
+    <meta property="og:image" content="https://domain-tbd.example/images/hero-home-lab.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="876">
+    <meta property="og:image:alt" content="Yi-Pin Huang checking mycelium materials in a balcony home lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="../../Yipin%20photo.png">
+    <link rel="stylesheet" href="../assets/site.css">
+    <script src="../assets/site.js"></script>
+</head>
+<body>
+
+<div class="preview-bar">
+    <div class="wrap"><strong>Preview</strong>　<span class="ph">Highlighted text</span> is placeholder content still to be confirmed. The form isn't connected yet, so nothing is sent.</div>
+</div>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="index.html" aria-label="Living Machines Lab home">
+            <span class="brand-name">Living Machines Lab</span>
+            <span class="brand-founder">Yi-Pin Huang</span>
+        </a>
+        <nav class="site-nav" aria-label="Main menu">
+            <a href="services.html">Services</a>
+            <a href="cases.html">Cases</a>
+            <a href="about.html">About</a>
+            <a class="lang-switch" href="../contact.html" hreflang="zh-TW" lang="zh-TW">中文</a>
+        </nav>
+        <a class="btn header-cta" href="contact.html" aria-current="page">Get in touch</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="wrap">
+            <p class="eyebrow" data-reveal>Contact</p>
+            <h1 data-reveal>Let's talk</h1>
+            <p class="lead" data-reveal>Fill in the form below and I'll reply within 3 working days. It's fine if you haven't worked out the details yet. Just tell me what you have in mind.</p>
+        </div>
+    </section>
+
+    <div class="wrap contact-grid">
+
+        <!-- 接上 Formspree：把 action 和 data-endpoint 都換成 https://formspree.io/f/你的表單 ID（和中文版 contact.html 用同一個），再拿掉下方的預覽提示 -->
+        <form class="form" id="inquiry-form" method="post" action="" data-endpoint="" novalidate data-reveal>
+            <input type="hidden" name="_subject" value="Living Machines Lab website inquiry (English)">
+
+            <div class="field-row">
+                <div class="field">
+                    <label for="org">Organization<span class="req">Required</span></label>
+                    <input type="text" id="org" name="organization" autocomplete="organization" placeholder="School, institution, or company" required>
+                </div>
+                <div class="field">
+                    <label for="name">Name and title<span class="req">Required</span></label>
+                    <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Alex Chen, Head of Department" required>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="email">Email<span class="req">Required</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <fieldset class="field">
+                <legend>Which service?<span class="req">Required</span></legend>
+                <div class="choice-grid">
+                    <label class="choice"><input type="radio" name="service" value="workshops" required> Workshops &amp; Courses</label>
+                    <label class="choice"><input type="radio" name="service" value="lab-setup"> Lab Setup Consulting</label>
+                    <label class="choice"><input type="radio" name="service" value="material-rd"> Material R&amp;D</label>
+                    <label class="choice"><input type="radio" name="service" value="other"> Other / not sure yet</label>
+                </div>
+            </fieldset>
+
+            <div class="field-row">
+                <div class="field">
+                    <label for="audience">Participants and group size</label>
+                    <input type="text" id="audience" name="audience" placeholder="e.g. third-year design students, about 20">
+                </div>
+                <div class="field">
+                    <label for="timing">Preferred timing</label>
+                    <input type="text" id="timing" name="timing" placeholder="e.g. spring semester 2027">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="budget">Budget range</label>
+                <select id="budget" name="budget">
+                    <option value="Not sure yet">Not sure yet</option>
+                    <option value="Under NT$50,000">Under NT$50,000</option>
+                    <option value="NT$50,000–150,000">NT$50,000–150,000</option>
+                    <option value="NT$150,000–500,000">NT$150,000–500,000</option>
+                    <option value="Over NT$500,000">Over NT$500,000</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="message">What would you like to do?<span class="req">Required</span></label>
+                <textarea id="message" name="message" placeholder="A short description of your idea. Reference links are welcome." required></textarea>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" tabindex="-1" hidden>
+                This is a preview: the form isn't connected yet, so your details are <strong>not sent</strong> or stored.<br>
+                <span class="ph">To do: the Formspree form URL (after the account and form are set up)</span>
+            </div>
+
+            <p class="form-status" id="form-result" role="status" tabindex="-1" hidden></p>
+
+            <div class="btn-row">
+                <button class="btn" type="submit">Send inquiry</button>
+            </div>
+        </form>
+
+        <aside>
+            <div class="aside-card" data-reveal>
+                <h3>What happens next</h3>
+                <ol class="dash-list">
+                    <li><strong>Reply</strong>: within 3 working days</li>
+                    <li><strong>Talk</strong>: a free 30-minute online call</li>
+                    <li><strong>Propose</strong>: a content plan and quote within one week</li>
+                </ol>
+            </div>
+            <div class="aside-card" data-reveal>
+                <h3>Other ways to reach me</h3>
+                <ul class="dash-list">
+                    <li>Email: <a href="mailto:apinrec@gmail.com">apinrec@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/yipin.play/" target="_blank" rel="noopener">Instagram @yipin.play</a></li>
+                </ul>
+            </div>
+            <div class="aside-card" data-reveal>
+                <h3>Not sure which service?</h3>
+                <p>Have a look at the three ways to work together, with examples.</p>
+                <p><a href="services.html">See services →</a></p>
+            </div>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div>
+                <p class="footer-brand">Living Machines Lab</p>
+                <p>From a bag of mycelium to a whole lab.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:apinrec@gmail.com">apinrec@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/yipin.play/" target="_blank" rel="noopener">Instagram @yipin.play</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>More</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="../../index.html">Archive: Design in Progress</a></li>
+                    <li><a href="../contact.html" hreflang="zh-TW" lang="zh-TW">中文版</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Living Machines Lab | Yi-Pin Huang</p>
+    </div>
+</footer>
+
+</body>
+</html>

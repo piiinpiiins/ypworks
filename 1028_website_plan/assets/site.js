@@ -59,6 +59,16 @@
     var result = document.getElementById("form-result");
     var button = form.querySelector('button[type="submit"]');
     var endpoint = form.getAttribute("data-endpoint");
+    var en = (document.documentElement.lang || "").indexOf("en") === 0;
+    var msg = en ? {
+      sending: "Sending…",
+      success: "Thank you, your inquiry has been received. I'll reply within 3 working days.",
+      error: "Something went wrong. Please try again later, or email apinrec@gmail.com directly."
+    } : {
+      sending: "送出中…",
+      success: "謝謝，已經收到你的洽詢。我會在 3 個工作天內回覆。",
+      error: "送出失敗，請稍後再試，或直接寫信到 apinrec@gmail.com。"
+    };
 
     function show(text) {
       result.textContent = text;
@@ -78,7 +88,7 @@
       }
 
       button.disabled = true;
-      show("送出中…");
+      show(msg.sending);
       fetch(endpoint, {
         method: "POST",
         body: new FormData(form),
@@ -86,9 +96,9 @@
       }).then(function (res) {
         if (!res.ok) throw new Error(res.status);
         form.reset();
-        show("謝謝，已經收到你的洽詢。我會在 3 個工作天內回覆。");
+        show(msg.success);
       }).catch(function () {
-        show("送出失敗，請稍後再試，或直接寫信到 apinrec@gmail.com。");
+        show(msg.error);
       }).then(function () {
         button.disabled = false;
       });
