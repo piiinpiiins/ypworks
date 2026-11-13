@@ -557,7 +557,7 @@ a.case-card:hover img { transform: scale(1.04); }
 
 .service-section { padding: 88px 0; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
 
-/* 文字（標題、解決什麼問題、適合誰）都在左欄，圖單獨在右欄；手機改成 標題 → 圖 → 文字 */
+/* 文字（標題、解決什麼問題、適合誰）都在左欄，圖單獨在右欄並上下置中；手機改成 標題 → 圖 → 文字 */
 .service-head {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -581,8 +581,7 @@ a.case-card:hover img { transform: scale(1.04); }
 
 .service-head figure {
   grid-area: media;
-  position: sticky;
-  top: 88px;
+  align-self: center;
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
@@ -611,6 +610,9 @@ a.case-card:hover img { transform: scale(1.04); }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 48px;
 }
+
+/* 左右兩欄的區塊靠上對齊；欄與欄之間（手機上是上下之間）的距離交給 gap */
+.two-col > .block { margin-top: 0; }
 
 .dash-list { list-style: none; }
 .dash-list li { position: relative; padding-left: 18px; color: var(--muted); }
@@ -1078,7 +1080,6 @@ blockquote.quote cite {
   .two-col,
   .contact-grid { grid-template-columns: 1fr; }
   .service-head { grid-template-rows: auto; grid-template-areas: "intro" "media" "body"; row-gap: 32px; }
-  .service-head figure { position: static; }
   .hero-grid { gap: 36px; }
   .hero-media img { aspect-ratio: 16 / 10; }
   .service-grid { grid-template-columns: 1fr; }
