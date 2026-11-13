@@ -23,6 +23,11 @@ week5：成果 demo
 招募對象：實踐大學設計學院研究生 12 名
 報名截止時間：2025/10/28 23:59
 
+合作：
+
+葉博允：課程內容共授、自造設計工作坊設備
+葉銘琛：台北常見鳥類介紹
+
 
 
 Mycelium Birdhouse - Living Materials and Machines Series vol.5
