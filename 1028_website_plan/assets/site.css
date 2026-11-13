@@ -51,7 +51,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-img { display: block; max-width: 100%; height: auto; }
+img, video { display: block; max-width: 100%; height: auto; }
 
 .wrap {
   max-width: var(--max);
@@ -817,7 +817,10 @@ dl.case-meta dd { color: var(--fg); }
   overflow: hidden;
 }
 
-.case-figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.case-figure img,
+.case-figure video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.case-figure video { background: var(--line); }
+.case-figure + .case-figure { margin-top: 24px; }
 
 .story-row {
   display: grid;
@@ -953,6 +956,7 @@ blockquote.quote cite {
 .gallery figcaption { font-size: 12px; color: var(--muted); padding: 10px 12px; border-top: 1px solid var(--line); }
 
 .source-links { font-size: 13px; color: var(--muted); }
+
 .source-links a { margin-right: 4px; }
 
 .case-nav {

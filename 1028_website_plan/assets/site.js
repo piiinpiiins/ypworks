@@ -131,10 +131,22 @@
     apply(valid ? initial : "all");
   }
 
+  // Short looping clips autoplay muted. For people who prefer reduced motion,
+  // stop the autoplay and show the controls so they can play it themselves.
+  function initVideos() {
+    if (!reduce) return;
+    Array.prototype.forEach.call(document.querySelectorAll("video[autoplay]"), function (v) {
+      v.removeAttribute("autoplay");
+      v.pause();
+      v.controls = true;
+    });
+  }
+
   function init() {
     startReveal();
     initContactForm();
     initCaseFilter();
+    initVideos();
   }
 
   if (document.readyState === "loading") {
