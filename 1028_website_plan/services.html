@@ -31,7 +31,7 @@
           "name": "工作坊與課程",
           "alternateName": "Workshops & Courses",
           "serviceType": "生物設計工作坊",
-          "description": "讓學生或團隊親手培養、塑形真菌材料，在幾小時到幾週內做出自己的生物設計原型。",
+          "description": "讓設計師、學生或團隊親手培養、塑形真菌材料，大約六週可做出自己的生物設計原型。",
           "url": "https://domain-tbd.example/services.html#workshops",
           "provider": {
             "@type": "Organization",
@@ -90,7 +90,7 @@
 <body>
 
 <div class="preview-bar">
-    <div class="wrap"><strong>預覽版 Preview</strong>　<span class="ph">黃底文字</span>是待確認的佔位內容。</div>
+    <div class="wrap"><strong>預覽版 Preview</strong>　<span class="ph">實線底線</span>：需要你填入的內容。<span class="tbc" title="滑鼠移到波浪底線上，會顯示要確認什麼">波浪底線</span>：我不確定的寫法，滑鼠移上去可以看要確認什麼。</div>
 </div>
 
 <header class="site-header">
@@ -114,7 +114,7 @@
     <section class="page-hero">
         <div class="wrap">
             <p class="eyebrow" data-reveal>Services</p>
-            <h1 data-reveal>三種合作方式
+            <h1 data-reveal>合作方式有這三種
                 <span class="en">Three ways to work together</span>
             </h1>
             <p class="lead" data-reveal>從一場工作坊、一間實驗室，到一種新材料。每項服務都可以單獨委託，也可以組合。費用依需求報價。</p>
@@ -130,30 +130,29 @@
     <section class="service-section" id="workshops">
         <div class="wrap">
             <div class="service-head">
-                <div>
+                <div class="service-intro">
                     <p class="eyebrow" data-reveal>01</p>
                     <h2 data-reveal>工作坊與課程<span class="en">Workshops &amp; Courses</span></h2>
-                    <p class="one-liner" data-reveal>讓學生或團隊親手培養、塑形真菌材料，在幾小時到幾週內做出自己的生物設計原型。</p>
+                    <p class="one-liner" data-reveal>讓設計師、學生或團隊親手培養、塑形真菌材料，大約六週可做出自己的生物設計原型。</p>
                 </div>
                 <figure data-reveal>
                     <img src="images/service-workshops.jpg" alt="生物設計工作營的分享時間，螢幕上投影著顯微鏡畫面" width="1600" height="900" loading="lazy">
                 </figure>
-            </div>
-
-            <div class="two-col">
-                <div class="block" data-reveal>
-                    <h3>解決什麼問題</h3>
-                    <p>你想讓學生接觸生物設計與永續材料，但校內沒有相關師資、不知道要準備哪些設備，也沒有現成的教案。</p>
-                    <p>生物材料會長、會變、會失敗，一次性的講座很難讓人真的學會。我的工作坊從消毒、培養、塑形到乾燥一步步帶，讓參與者親手經歷一種材料的完整生命週期。</p>
-                </div>
-                <div class="block" data-reveal>
-                    <h3>適合誰</h3>
-                    <ul class="dash-list">
-                        <li>大學設計、建築、工業設計、服裝相關系所</li>
-                        <li>高中跨域與自主學習課程</li>
-                        <li>美術館、藝術節的教育推廣活動</li>
-                        <li>企業內訓與團隊共創</li>
-                    </ul>
+                <div class="service-body">
+                    <div class="block" data-reveal>
+                        <h3>解決什麼問題</h3>
+                        <p>也許你想讓學生接觸生物設計與永續材料，但校內沒有相關師資、不知道要準備哪些設備，也沒有現成的教案。</p>
+                        <p>生物材料會長、會變、會失敗，單次的講座很難讓人真的學會。我的工作坊從消毒、培養、塑形到乾燥一步步實作，讓參與者親手經歷一種材料的完整生命週期。</p>
+                    </div>
+                    <div class="block" data-reveal>
+                        <h3>適合誰</h3>
+                        <ul class="dash-list">
+                            <li>大學設計、建築、工業設計、服裝相關系所</li>
+                            <li>高中跨域與自主學習課程</li>
+                            <li>美術館、藝術節的教育推廣活動</li>
+                            <li>企業內訓與團隊共創</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
 
@@ -168,8 +167,8 @@
                     </div>
                     <div class="plan" data-reveal>
                         <h4>體驗工作坊</h4>
-                        <span class="plan-meta">約 3 小時・最多 20 人</span>
-                        <p>認識真菌材料，用材料包做出第一個小樣本。</p>
+                        <span class="plan-meta">約 4 小時・最多 10 人</span>
+                        <p>認識真菌材料，介紹用材料包做出第一個小樣本的流程。</p>
                     </div>
                     <div class="plan" data-reveal>
                         <h4>系列工作營</h4>
@@ -177,12 +176,14 @@
                         <p>從培養、模具到成品，最後辦一場成果展。</p>
                         <p class="example">例：「有生命的材料與機器」系列 5 期（2023–2025）</p>
                     </div>
+                    <!-- 暫時隱藏（2026-11-12）：密集營隊目前還做不到，未來可能恢復。要恢復時拿掉這段註解即可。
                     <div class="plan" data-reveal>
                         <h4>密集營隊</h4>
                         <span class="plan-meta">5–7 天・最多 24 人</span>
                         <p>主題式密集課程，可以邀請國際講者。</p>
                         <p class="example">例：From Sequence to Substance，邀請 Dr. Raphael Kim（2026）</p>
                     </div>
+                    -->
                 </div>
             </div>
 
@@ -234,7 +235,7 @@
     <section class="service-section" id="lab-setup">
         <div class="wrap">
             <div class="service-head">
-                <div>
+                <div class="service-intro">
                     <p class="eyebrow" data-reveal>02</p>
                     <h2 data-reveal>實驗室建置顧問<span class="en">Lab Setup Consulting</span></h2>
                     <p class="one-liner" data-reveal>從空間、設備到第一堂課，陪你把一間實驗室從零做起來，而且有人用。</p>
@@ -242,21 +243,20 @@
                 <figure data-reveal>
                     <img src="images/case-vision-base.jpg" alt="在生物安全櫃前舉起培養皿觀察" width="1600" height="898" loading="lazy">
                 </figure>
-            </div>
-
-            <div class="two-col">
-                <div class="block" data-reveal>
-                    <h3>解決什麼問題</h3>
-                    <p>你有預算、有空間，但不確定該買哪些設備、怎麼配置，也擔心建好之後沒人會用。</p>
-                    <p>空間建好只是開始，讓人願意走進來用才是難題。所以我會把「啟動課程」一起規劃進去：設備還沒到，第一批使用者就已經在上課了。</p>
-                </div>
-                <div class="block" data-reveal>
-                    <h3>適合誰</h3>
-                    <ul class="dash-list">
-                        <li>大學院系：生物材料室、數位製造工坊、跨域實作基地</li>
-                        <li>高中自造教室與 STEAM 教室</li>
-                        <li>文化機構與企業創新中心</li>
-                    </ul>
+                <div class="service-body">
+                    <div class="block" data-reveal>
+                        <h3>解決什麼問題</h3>
+                        <p>也許你有預算、有空間，但不確定該買哪些設備、怎麼配置，也擔心建好之後沒人會用。</p>
+                        <p>空間建好只是開始，讓人願意走進來用才是難題。所以我會把「啟動課程」一起規劃進去：設備還沒到，第一批使用者就已經在上課了。</p>
+                    </div>
+                    <div class="block" data-reveal>
+                        <h3>適合誰</h3>
+                        <ul class="dash-list">
+                            <li>大學院系：生物材料室、數位製造工坊、跨域實作基地</li>
+                            <li>自造基地</li>
+                            <li>文化機構與企業創新中心</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
 
@@ -313,7 +313,7 @@
     <section class="service-section" id="material-rd">
         <div class="wrap">
             <div class="service-head">
-                <div>
+                <div class="service-intro">
                     <p class="eyebrow" data-reveal>03</p>
                     <h2 data-reveal>材料研發合作<span class="en">Material R&amp;D</span></h2>
                     <p class="one-liner" data-reveal>和品牌、設計團隊一起開發真菌複合材料，並把過程整理成可以重複的方法。</p>
@@ -321,22 +321,21 @@
                 <figure data-reveal>
                     <img src="images/service-material-rd.jpg" alt="長滿白色菌絲、約 A4 大小的真菌複合材" width="1600" height="900" loading="lazy">
                 </figure>
-            </div>
-
-            <div class="two-col">
-                <div class="block" data-reveal>
-                    <h3>解決什麼問題</h3>
-                    <p>你想在產品、空間或展覽中使用生物材料，但做不出穩定的樣本，或需要一個懂設計又能動手的合作者。</p>
-                    <p>真菌材料最難的不是養出來，而是在它短暫的可塑期內，把它變成你要的形狀。這正是我這幾年在研究的事。</p>
-                </div>
-                <div class="block" data-reveal>
-                    <h3>適合誰</h3>
-                    <ul class="dash-list">
-                        <li>品牌與產品團隊</li>
-                        <li>材料新創</li>
-                        <li>建築、室內與展覽設計工作室</li>
-                        <li>研究單位與學術合作</li>
-                    </ul>
+                <div class="service-body">
+                    <div class="block" data-reveal>
+                        <h3>解決什麼問題</h3>
+                        <p>也許你想把真菌材料用在產品上，需要一個懂設計又能動手的合作者。</p>
+                        <p>真菌材料困難的除了養出來，也需要在短暫的可塑期內，把它變成你要的形狀，這也是我這幾年在研究的事。</p>
+                    </div>
+                    <div class="block" data-reveal>
+                        <h3>適合誰</h3>
+                        <ul class="dash-list">
+                            <li>品牌與產品團隊</li>
+                            <li>材料新創</li>
+                            <li>建築、室內與展覽設計工作室</li>
+                            <li>研究單位與學術合作</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
 
