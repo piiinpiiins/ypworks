@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/", "destination": "/lab/services.html", "permanent": false },
-    { "source": "/lab", "destination": "/lab/", "permanent": false }
+    { "source": "/lab", "destination": "/lab/", "permanent": false },
+    { "source": "/lab/en", "destination": "/lab/en/", "permanent": false }
   ],
   "rewrites": [
     { "source": "/lab/", "destination": "/1028_website_plan/index.html" },
