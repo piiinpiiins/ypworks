@@ -4,6 +4,8 @@
     { "source": "/lab", "destination": "/lab/", "permanent": false }
   ],
   "rewrites": [
+    { "source": "/lab/", "destination": "/1028_website_plan/index.html" },
+    { "source": "/lab/en/", "destination": "/1028_website_plan/en/index.html" },
     { "source": "/lab/:path*", "destination": "/1028_website_plan/:path*" }
   ]
 }
