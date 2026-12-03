@@ -5,19 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>洽詢工作坊、實驗室建置與材料研發合作｜Living Machines Lab</title>
     <meta name="description" content="洽詢 Living Machines Lab 的工作坊與課程、實驗室建置顧問或材料研發合作。">
-    <!-- SEO：網域還沒定，上線前把 domain-tbd.example 全部換成正式網址 -->
-    <link rel="canonical" href="https://domain-tbd.example/contact.html">
-    <link rel="alternate" hreflang="zh-TW" href="https://domain-tbd.example/contact.html">
-    <link rel="alternate" hreflang="en" href="https://domain-tbd.example/en/contact.html">
-    <link rel="alternate" hreflang="x-default" href="https://domain-tbd.example/contact.html">
+    <link rel="canonical" href="https://yipinworks.vercel.app/lab/contact.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://yipinworks.vercel.app/lab/contact.html">
+    <link rel="alternate" hreflang="en" href="https://yipinworks.vercel.app/lab/en/contact.html">
+    <link rel="alternate" hreflang="x-default" href="https://yipinworks.vercel.app/lab/contact.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Living Machines Lab">
     <meta property="og:locale" content="zh_TW">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:title" content="洽詢工作坊、實驗室建置與材料研發合作｜Living Machines Lab">
     <meta property="og:description" content="洽詢 Living Machines Lab 的工作坊與課程、實驗室建置顧問或材料研發合作。">
-    <meta property="og:url" content="https://domain-tbd.example/contact.html">
-    <meta property="og:image" content="https://domain-tbd.example/images/hero-home-lab.jpg">
+    <meta property="og:url" content="https://yipinworks.vercel.app/lab/contact.html">
+    <meta property="og:image" content="https://yipinworks.vercel.app/lab/images/hero-home-lab.jpg">
     <meta property="og:image:width" content="1600">
     <meta property="og:image:height" content="876">
     <meta property="og:image:alt" content="黃宜品在陽台的 Home Lab 檢查真菌材料">
@@ -27,10 +26,6 @@
     <script src="assets/site.js"></script>
 </head>
 <body>
-
-<div class="preview-bar">
-    <div class="wrap"><strong>預覽版 Preview</strong>　<span class="ph">實線底線</span>：需要你填入的內容。<span class="tbc" title="滑鼠移到波浪底線上，會顯示要確認什麼">波浪底線</span>：我不確定的寫法，滑鼠移上去可以看要確認什麼。表單服務還沒接上，送出時不會傳送任何資料。</div>
-</div>
 
 <header class="site-header">
     <div class="wrap">
@@ -56,13 +51,25 @@
             <h1 data-reveal>先聊聊
                 <span class="en">Let's talk</span>
             </h1>
-            <p class="lead" data-reveal>填寫下面的表單，我會在 3 個工作天內回覆。如果還沒想清楚要做什麼也沒關係，簡單寫下你的想法就好。</p>
+            <p class="lead" data-reveal>寫信給我，我會在 3 個工作天內回覆。如果還沒想清楚要做什麼也沒關係，簡單寫下你的想法就好。</p>
         </div>
     </section>
 
     <div class="wrap contact-grid">
 
-        <!-- 接上 Formspree：把 action 和 data-endpoint 都換成 https://formspree.io/f/你的表單 ID，再拿掉下方的預覽提示 -->
+        <div class="email-card" data-reveal>
+            <h2>寫信給我</h2>
+            <p class="email-big"><a href="mailto:apinrec@gmail.com" data-mailto-subject="Living Machines Lab 網站洽詢">apinrec@gmail.com</a></p>
+            <p>信裡可以簡單寫下：</p>
+            <ul class="dash-list">
+                <li>機構或單位，以及你的稱呼</li>
+                <li>想洽詢的服務：工作坊與課程、實驗室建置顧問、材料研發合作，或還不確定</li>
+                <li>參與對象與人數、希望的時程、預算範圍</li>
+                <li>想做的事，有參考連結也歡迎附上</li>
+            </ul>
+        </div>
+
+        <!-- 暫時隱藏（2026-12-03）：表單還沒接上 Formspree，上線版先只留 Email。接好後：把 action 和 data-endpoint 換成 https://formspree.io/f/你的表單 ID、拿掉下方的預覽提示，再拿掉這段註解，並把上面的 email-card 拿掉或保留。
         <form class="form" id="inquiry-form" method="post" action="" data-endpoint="" novalidate data-reveal>
             <input type="hidden" name="_subject" value="Living Machines Lab 網站洽詢">
 
@@ -130,6 +137,7 @@
                 <button class="btn" type="submit">送出洽詢</button>
             </div>
         </form>
+        -->
 
         <aside>
             <!-- 暫時隱藏（2026-11-12）：「接下來會發生什麼」卡片。要恢復時拿掉這段註解即可。
@@ -145,7 +153,6 @@
             <div class="aside-card" data-reveal>
                 <h3>其他聯絡方式</h3>
                 <ul class="dash-list">
-                    <li>Email：<a href="mailto:apinrec@gmail.com">apinrec@gmail.com</a></li>
                     <li><a href="https://www.instagram.com/yipin.play/" target="_blank" rel="noopener">Instagram @yipin.play</a></li>
                 </ul>
             </div>

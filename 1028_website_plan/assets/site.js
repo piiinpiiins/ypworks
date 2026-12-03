@@ -142,11 +142,37 @@
     });
   }
 
+  // Contact email link: add a subject line, naming the service when the page
+  // was opened from a service button (contact.html?service=…).
+  function initMailto() {
+    var link = document.querySelector("a[data-mailto-subject]");
+    if (!link) return;
+    var en = (document.documentElement.lang || "").indexOf("en") === 0;
+    var names = en
+      ? { "workshops": "Workshops & Courses", "lab-setup": "Lab Setup Consulting", "material-rd": "Material R&D" }
+      : { "workshops": "工作坊與課程", "lab-setup": "實驗室建置顧問", "material-rd": "材料研發合作" };
+    var subject = link.getAttribute("data-mailto-subject");
+    var service = new URLSearchParams(location.search).get("service");
+    if (service && names.hasOwnProperty(service)) subject += (en ? ": " : "：") + names[service];
+    link.href = link.getAttribute("href").split("?")[0] + "?subject=" + encodeURIComponent(subject);
+  }
+
+  // Review mode: ?marks in the URL shows the .ph / .tbc markers and their notes.
+  function initMarks() {
+    if (!/[?&]marks(=|&|$)/.test(location.search)) return;
+    root.classList.add("show-marks");
+    Array.prototype.forEach.call(document.querySelectorAll(".tbc[data-note]"), function (el) {
+      el.title = el.getAttribute("data-note");
+    });
+  }
+
   function init() {
     startReveal();
     initContactForm();
     initCaseFilter();
     initVideos();
+    initMailto();
+    initMarks();
   }
 
   if (document.readyState === "loading") {

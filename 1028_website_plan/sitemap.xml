@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 網域還沒定：上線前把 domain-tbd.example 全部換成正式網址；新增頁面時在這裡加一筆 -->
+<!-- 新網站放在 https://yipinworks.vercel.app/lab/（Vercel 把 /lab/ 對應到 1028_website_plan/）；新增頁面時在這裡加一筆 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://domain-tbd.example/</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/services.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/cases.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/cases/vision-base.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/cases/living-materials-series.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/cases/sequence-to-substance.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/cases/planar-forming.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/about.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/contact.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/services.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/cases.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/cases/vision-base.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/cases/living-materials-series.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/cases/sequence-to-substance.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/cases/planar-forming.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/about.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://domain-tbd.example/en/contact.html</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/services.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/cases.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/cases/vision-base.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/cases/living-materials-series.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/cases/sequence-to-substance.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/cases/planar-forming.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/about.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/contact.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/services.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/cases.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/cases/vision-base.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/cases/living-materials-series.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/cases/sequence-to-substance.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/cases/planar-forming.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/about.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://yipinworks.vercel.app/lab/en/contact.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

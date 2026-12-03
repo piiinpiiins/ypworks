@@ -119,12 +119,14 @@ summary:focus-visible {
   white-space: nowrap;
 }
 
-/* ---------- review markers (preview only) ----------
+/* ---------- review markers ----------
    .ph  = content Yipin still needs to fill in (solid underline)
-   .tbc = wording I'm not sure about; the title attribute says what to check (wavy underline) */
+   .tbc = wording I'm not sure about; data-note says what to check (wavy underline)
+   The live site shows them as plain text. Add ?marks to a page's URL to see them
+   again while reviewing (site.js then adds html.show-marks and turns the notes into tooltips). */
 
-.ph,
-.tbc {
+.show-marks .ph,
+.show-marks .tbc {
   text-decoration-line: underline;
   text-decoration-color: var(--mark);
   text-decoration-thickness: 2px;
@@ -132,9 +134,9 @@ summary:focus-visible {
   text-decoration-skip-ink: none;
 }
 
-.ph { color: var(--mark-fg); }
+.show-marks .ph { color: var(--mark-fg); }
 
-.tbc {
+.show-marks .tbc {
   text-decoration-style: wavy;
   text-decoration-thickness: 1.5px;
   cursor: help;
@@ -773,6 +775,18 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.7; }
 }
 
 .aside-card + .aside-card { margin-top: 16px; }
+
+/* 聯絡頁：表單接上 Formspree 之前，先用 Email 區塊 */
+.email-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 28px;
+}
+.email-card h2 { font-size: 15px; margin-bottom: 6px; }
+.email-card .email-big { font-size: clamp(20px, 3.2vw, 28px); margin-bottom: 20px; overflow-wrap: anywhere; }
+.email-card > p { color: var(--muted); font-size: 14px; }
+.email-card .dash-list { margin-top: 10px; }
+.email-card .dash-list li { font-size: 14px; }
 .aside-card h3 { font-size: 14px; margin-bottom: 10px; }
 .aside-card p, .aside-card li { font-size: 13px; }
 
